@@ -131,7 +131,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Haizhou's Portfolio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_description: Build notes from my car and engineering projects
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
