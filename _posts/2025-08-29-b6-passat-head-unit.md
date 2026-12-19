@@ -20,6 +20,8 @@ The stock radio was the obvious weak point of a 2008 car. Replacing it with a ne
   今天来给3.6瓦罐老迈腾B6装Carplay主机684和麦克风 "Installing a CarPlay head unit (684) and a microphone in my old 3.6 VR6 B6."
 </div>
 
+Full write-up: [Installing a CarPlay head unit and factory-position mic](/blog/2023/b6-passat-carplay-684/).
+
 ## 2. A custom theme (April 2023)
 
 {% include bilibili.liquid bvid="BV1hP411S7Fy" title="A homemade Bocchi the Rock theme for a VW head unit" %}
@@ -28,13 +30,15 @@ The stock radio was the obvious weak point of a 2008 car. Replacing it with a ne
   我超，结束乐队！自制大众车机孤独摇滚主题展示 "Kessoku Band! Showing off my homemade <em>Bocchi the Rock!</em> theme for a VW head unit."
 </div>
 
-## 3. Cracking the 682 and flashing it to 682D (November 2023)
+## 3. Flashing it to 684D (November 2023)
 
 {% include bilibili.liquid bvid="BV1xj411Y78Y" title="Cracking a 682 head unit and flashing it to 682D" %}
 
 <div class="caption">
   大众迈腾B6之破解我的682主机，刷到682D版本 "Cracking my 682 head unit and flashing it to the 682D version."
 </div>
+
+Despite the title, my unit is a 684, and it became a 684D on software 478T. Full write-up: [Flashing it to the 684D firmware](/blog/2023/b6-passat-682d/). Two more videos from that month: [replacing the touchscreen with dead spots](/blog/2023/b6-passat-684-touchscreen/), and [bricking the unit and recovering it over UART](/blog/2023/b6-passat-684-unbrick/).
 
 ## 4. Unlocking the vehicle menu on a North American 682 (August 2025)
 
@@ -44,4 +48,4 @@ The stock radio was the obvious weak point of a 2008 car. Replacing it with a ne
   北美版682车机解锁车辆菜单，为什么要费这么大劲？【第一期】 "Unlocking the vehicle menu on a North American 682: why does it take so much effort? (Part 1)"
 </div>
 
-North American versions of this unit hide the vehicle settings menu. Part 1 explains why unlocking it is so much more work than on other regions' units.
+North American units don't include the HMI for the vehicle menu at all, so I tried cross-flashing mine to European firmware, and bricked it again. Full write-up: [Unlocking the vehicle menu, part 1](/blog/2025/b6-passat-682-vehicle-menu/).

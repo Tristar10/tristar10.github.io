@@ -31,7 +31,7 @@ B6s up to 2010 have the original cluster with a red display. I fitted a white-on
   迈腾B6 没法刷隐藏？拆开仪表烧写软件不就好了！ "Can't enable hidden features on the B6? Just open the cluster and flash the software!"
 </div>
 
-Some features can't be turned on with normal coding on this cluster. Right after the swap, I opened the cluster up and flashed its software directly to get them.
+Settings like the mileage can't be changed over OBD, so I took the cluster apart, read its 24LC32 EEPROM with a CH341A clip, corrected the mileage and switched the coolant needle to its real reading, then wrote it back. Full write-up: [Flashing the cluster EEPROM](/blog/2023/b6-passat-cluster-eeprom-flash/).
 
 ## 3. The 3D-display cluster (November 2023)
 
@@ -41,4 +41,4 @@ Some features can't be turned on with normal coding on this cluster. Right after
   在美国的迈腾B6改3D仪表，改的焦头烂额啊！ "Swapping a 3D cluster into a B6 in the US, and it gave me a real headache!"
 </div>
 
-The last step was the cluster with the 3D display. Doing this on a US-market car turned into a long fight, which the video goes through.
+The last step was a colour 3D cluster from a 2021-23 US Passat, with its internals moved into my Magotan housing. Getting EEPROMs that matched my car's immobiliser took about two weeks and caused ABS and start-up trouble along the way. Full write-up: [Fitting a 2021-23 US Passat 3D colour cluster](/blog/2023/b6-passat-3d-cluster/).

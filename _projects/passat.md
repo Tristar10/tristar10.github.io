@@ -20,7 +20,18 @@ Almost everything I did to it is on my Bilibili channel, [Tristarrrr](https://sp
 | [Swapping a Passat CC cluster into my 4Motion B6](/blog/2023/b6-passat-4motion-cluster-swap/) | A junkyard CC cluster, and adding the missing 4Motion fuel sender wires to the adapter |
 | [Instrument clusters: from black-and-white to 3D](/blog/2023/b6-passat-cluster-series/)            | All three cluster videos: the swap, flashing the cluster firmware, and the 3D cluster |
 | [Getting factory adaptive cruise working](/blog/2023/b6-passat-adaptive-cruise/)                   | The four-video adaptive cruise saga: gateway trouble, the stalk, and getting it back  |
-| [Head units: CarPlay, custom themes and unlocking the 682](/blog/2025/b6-passat-head-unit/)        | Installing a CarPlay unit, a custom theme, and unlocking hidden head-unit menus      |
+| [Head units: CarPlay, custom themes and firmware](/blog/2025/b6-passat-head-unit/)        | Installing a CarPlay unit, a custom theme, and unlocking hidden head-unit menus      |
+| [Flashing the cluster EEPROM](/blog/2023/b6-passat-cluster-eeprom-flash/) | Reading the 24LC32 with a CH341A, fixing the mileage and options |
+| [Fitting a 2021-23 US Passat 3D colour cluster](/blog/2023/b6-passat-3d-cluster/) | Moving NMS cluster internals into the B6 housing, immobiliser EEPROMs |
+| [A gateway swap broke my adaptive cruise](/blog/2023/b6-passat-gateway-acc-relay/) | Tracking the ACC fault to relay J788 behind the dash |
+| [Swapping in a rare adaptive-cruise stalk](/blog/2023/b6-passat-acc-stalk/) | Steering wheel, column and clock spring removal for a wagon + ACC stalk |
+| [The missing steering angle sensor piece](/blog/2023/b6-passat-acc-back/) | G85 basic settings, a loose plug, and the 255 mph ACC bug |
+| [Installing a CarPlay head unit](/blog/2023/b6-passat-carplay-684/) | The 684 unit, CarPlay patch and a factory-position microphone |
+| [Flashing the head unit to 684D](/blog/2023/b6-passat-682d/) | CPU ID, metainfo generator, SWDL unlock and SD-card update |
+| [Replacing the 684's touchscreen](/blog/2023/b6-passat-684-touchscreen/) | A $10 anti-glare digitizer for a screen with dead spots |
+| [Unbricking the 684 over UART](/blog/2023/b6-passat-684-unbrick/) | Quadlock TX/RX pins, CH340, PuTTY and TechniBoot emergency download |
+| [Unlocking the vehicle menu, part 1](/blog/2025/b6-passat-682-vehicle-menu/) | Cross-flashing a North American unit to EU firmware, and bricking it again |
+| [Junkyard ventilated massage seats](/blog/2025/b6-passat-massage-seats/) | Fitting ventilated, massaging seats from a junkyard car |
 | [A family wagon at autocross and track days](/blog/2026/b6-passat-motorsport/)                     | Autocross and track-day results in a big, heavy all-wheel-drive wagon                 |
 
 ## Electronics and retrofits
@@ -43,7 +54,9 @@ Most of my time on this car went into its electronics. The B6 is old enough to b
 | Apr 2023 | [给3.6瓦罐老迈腾B6装Carplay主机684和麦克风](https://www.bilibili.com/video/BV1ik4y1a7Md/)                     | Installing a CarPlay head unit (684) and microphone                         |
 | Apr 2023 | [自制大众车机孤独摇滚主题展示](https://www.bilibili.com/video/BV1hP411S7Fy/)                                 | A head-unit theme I made, inspired by _Bocchi the Rock!_                    |
 | Nov 2023 | [在美国的迈腾B6改3D仪表，改的焦头烂额啊！](https://www.bilibili.com/video/BV1Qz4y1A7A6/)                        | Swapping in the 3D-display cluster, and all the headaches that came with it |
-| Nov 2023 | [大众迈腾B6之破解我的682主机，刷到682D版本](https://www.bilibili.com/video/BV1xj411Y78Y/)                       | Cracking my 682 head unit and flashing it to the 682D version               |
+| Nov 2023 | [大众迈腾B6之破解我的682主机，刷到682D版本](https://www.bilibili.com/video/BV1xj411Y78Y/)                       | Flashing my 684 head unit to the 684D firmware (title says 682)             |
+| Nov 2023 | [给我的断触682车机换一个触摸屏](https://www.bilibili.com/video/BV1ca4y1Q7du/) | Replacing the head unit's touchscreen with dead spots |
+| Nov 2023 | [我把684车机刷成砖了！然后妙手回春救回来了！](https://www.bilibili.com/video/BV17j411h71q/) | Bricking the 684 head unit and bringing it back over UART |
 | Dec 2023 | [自己动手给痛车R36换自适应巡航拨杆](https://www.bilibili.com/video/BV1s94y1N7Yc/)                             | Swapping in the adaptive cruise control stalk myself                        |
 | Dec 2023 | [迈腾B6的原厂自适应巡航回来了！](https://www.bilibili.com/video/BV1Hc411y7Ry/)                                | I broke it again while tinkering, then got factory adaptive cruise back     |
 | Apr 2025 | [给迈腾B6换垃圾场捡到的通风按摩座椅](https://www.bilibili.com/video/BV1vgGkzfEkT/)                              | Fitting ventilated, massaging seats I pulled from a junkyard                |

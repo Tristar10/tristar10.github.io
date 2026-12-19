@@ -30,7 +30,7 @@ My most-watched Passat video, showing what the system does on the road.
   迈腾B6改网关亏掉八千块钱？？？我是如何解决自适应巡航无法通信的 "Lost 8,000 on a B6 gateway swap? How I fixed adaptive cruise not communicating."
 </div>
 
-The CAN gateway routes messages between the car's buses. After changing it, the ACC module stopped communicating with the rest of the car. This video covers the costly mistake and how I tracked down the fix.
+I swapped in a gateway from a 2015 Passat to prepare for a newer head unit. The new gateway never switches on relay J788, which powers the ACC module, so ACC vanished. I found the relay (marked 479) pressed against the firewall and bridged it. Full write-up: [A gateway swap broke my adaptive cruise](/blog/2023/b6-passat-gateway-acc-relay/).
 
 ## 3. Swapping the ACC stalk (December 2023)
 
@@ -40,6 +40,8 @@ The CAN gateway routes messages between the car's buses. After changing it, the 
   自己动手给痛车R36换自适应巡航拨杆 "Swapping the adaptive cruise stalk on my itasha R36 myself."
 </div>
 
+I had broken the ACC part of my stalk during an earlier steering wheel swap. A rare new wagon + ACC stalk turned up on eBay for about $50. Full write-up: [Swapping in a rare adaptive-cruise stalk](/blog/2023/b6-passat-acc-stalk/).
+
 ## 4. ACC is back (December 2023)
 
 {% include bilibili.liquid bvid="BV1Hc411y7Ry" title="Getting the B6's factory adaptive cruise back" %}
@@ -48,4 +50,4 @@ The CAN gateway routes messages between the car's buses. After changing it, the 
   可靠的德国车又又又给我手贱搞坏了，迈腾B6的原厂自适应巡航回来了！ "I broke my 'reliable German car' again by tinkering, but the B6's factory adaptive cruise is back!"
 </div>
 
-Right after the stalk swap, and after breaking something else along the way, I got factory ACC working again.
+The new stalk came without the steering-angle-sensor piece that sits on the clock spring, which caused headlight and power steering faults. Refitting it, running the G85 basic setting and reseating a loose plug brought ACC back, along with a strange 255 mph set-speed bug. Full write-up: [The missing steering angle sensor piece](/blog/2023/b6-passat-acc-back/).
