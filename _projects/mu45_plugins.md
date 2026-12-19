@@ -3,7 +3,7 @@ layout: page
 title: AU/VST effects plugin collection
 description: Here is a collection of my home-made AU/VST music effects for musical production.
 img: assets/img/EQ.png
-importance: 1
+importance: 5
 category: work
 ---
 

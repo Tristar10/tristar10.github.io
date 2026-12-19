@@ -3,7 +3,7 @@ layout: page
 title: AltScreen TT - CarPlay maps on the Audi TT Virtual Cockpit
 description: Porting a CarPlay "AltScreen" hack to my 2019 Audi TT, so Apple and Google Maps run on the Virtual Cockpit with my own turn-by-turn panel.
 img: assets/img/altscreen/panel_layouts.png
-importance: 1
+importance: 2
 category: work
 ---
 

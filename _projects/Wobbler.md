@@ -3,7 +3,7 @@ layout: page
 title: Wobbler-A VST/AU Plugin that makes your sound wobble.
 description: This effect plugin is meant to create WObble Chords/Bass in music.
 img: assets/img/Cover.png
-importance: 1
+importance: 6
 category: work
 ---
 
@@ -52,7 +52,7 @@ Starting off, what is Wobble and why make a plugin for this purpose only? I am a
 </div>
 
 <section id="BodyPart" markdown="1">
-I have been using Xfer Records's LFOTool for quite a while to create the wobble effects. However, the plugin although very versatile, it is also very complicated. Therefore I wanted to make a straighHorward, simple yet useful plugin to create the effect of wobble on any instruments. This could be synths, bass, leads, or even other samples like vocals.
+I have been using Xfer Records's LFOTool for quite a while to create the wobble effects. However, the plugin although very versatile, it is also very complicated. Therefore I wanted to make a straightforward, simple yet useful plugin to create the effect of wobble on any instruments. This could be synths, bass, leads, or even other samples like vocals.
 <div class="row">
 </div>
 

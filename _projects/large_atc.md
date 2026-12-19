@@ -3,7 +3,7 @@ layout: page
 title: Large ATC - a VR air traffic control simulator
 description: A team-built Unity VR simulation of a multi-runway airport, with waypoint-based aircraft routing, a floating VR control panel and local voice commands.
 img: assets/img/large_atc/airport_overview.jpg
-importance: 1
+importance: 4
 category: work
 ---
 

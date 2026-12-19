@@ -2,6 +2,11 @@ github_users:
   - tristar10
 
 github_repos:
+  - Tristar10/OpenHaldex-S3
+  - Tristar10/audi-tt-8s-altscreen
+  - Tristar10/audi-tt-custom-dashboard
+  - Tristar10/mqbtelemetryreader
+  - Tristar10/RaceChronoTelemetryComp
   - Tristar10/MU45-Wobbler-Plugin
   - Tristar10/MU45-Delay-Plugin
   - Tristar10/BLE-Tagger

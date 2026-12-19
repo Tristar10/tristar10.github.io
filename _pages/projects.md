@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Things I've designed and built, from car electronics and embedded systems to music tools.
 nav: true
 nav_order: 3
 display_categories: [work]
