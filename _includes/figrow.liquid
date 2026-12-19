@@ -1,0 +1,16 @@
+{% comment %}
+  A row of up to three zoomable images with one caption.
+  Usage: {% include figrow.liquid dir="assets/img/blog/b6-gateway" a="relays" b="relay479" caption="..." %}
+{% endcomment %}
+<div class="row mt-3">
+  {% assign imgs = include.a | append: "," | append: include.b | append: "," | append: include.c | split: "," %}
+  {% for name in imgs %}
+    {% if name != "" %}
+      <div class="col-sm mt-3 mt-md-0">
+        {% capture p %}{{ include.dir }}/{{ name }}.jpg{% endcapture %}
+        {% include figure.liquid loading="lazy" path=p class="img-fluid rounded z-depth-1" zoomable=true %}
+      </div>
+    {% endif %}
+  {% endfor %}
+</div>
+{% if include.caption %}<div class="caption">{{ include.caption }}</div>{% endif %}
