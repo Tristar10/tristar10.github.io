@@ -9,11 +9,9 @@ thumbnail: assets/img/blog/b6-cluster/cover.jpg
 related_posts: false
 ---
 
-_Originally a video on my Bilibili channel: [迈腾B6四驱版本改黑白仪表有多难？](https://www.bilibili.com/video/BV1sc411L7Yj/) ("How hard is it to fit the black-and-white cluster to a 4WD Magotan B6?"). This post is the written version._
+_Part of [Project Passat](/projects/passat/), my B6 Passat build. Originally a video on my Bilibili channel: [迈腾B6四驱版本改黑白仪表有多难？](https://www.bilibili.com/video/BV1sc411L7Yj/) ("How hard is it to fit the black-and-white cluster to a 4WD Magotan B6?"). This post is the written version._
 
-<div class="ratio ratio-16x9 mb-4">
-  <iframe src="https://player.bilibili.com/player.html?bvid=BV1sc411L7Yj&page=1&high_quality=1&autoplay=0" title="B6 cluster swap video on Bilibili" allowfullscreen loading="lazy" referrerpolicy="no-referrer"></iframe>
-</div>
+{% include bilibili.liquid bvid="BV1sc411L7Yj" title="B6 cluster swap video on Bilibili" %}
 
 My car is a B6 Passat (the same car is sold in China as the Magotan B6) with the 4Motion all-wheel-drive drivetrain. The stock instrument cluster's small display gets the job done, but the higher-trim cluster has a large white-on-black multifunction display (people call it the "black-and-white" cluster) with proper menus for the trip computer, door and lighting status, and car settings. I wanted that cluster, and the 4WD version of the car makes the swap less plug-and-play than it looks.
 

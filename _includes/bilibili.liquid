@@ -1,0 +1,10 @@
+<div class="embed-responsive embed-responsive-16by9 rounded z-depth-1 mb-2">
+  <iframe
+    class="embed-responsive-item"
+    src="https://player.bilibili.com/player.html?bvid={{ include.bvid }}&page=1&high_quality=1&autoplay=0"
+    title="{{ include.title | default: 'Video on Bilibili' | escape }}"
+    allowfullscreen
+    loading="lazy"
+    referrerpolicy="no-referrer"
+  ></iframe>
+</div>

@@ -3,7 +3,7 @@ layout: page
 title: Cube Game - a multithreaded RTOS game on the TM4C123G
 description: A team-built real-time embedded game on an ARM Cortex-M4, with RTOS threads, semaphores, joystick input, LCD graphics and PWM sound.
 img: assets/img/rtos_cube_game/gameplay.jpg
-importance: 3
+importance: 4
 category: work
 ---
 

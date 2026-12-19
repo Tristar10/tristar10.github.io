@@ -3,7 +3,7 @@ layout: page
 title: JAVAFX Wordle Game
 description: A replica game of the NYT's Wordle to solve some addiction issue
 img: assets/img/nyt_gui.png
-importance: 7
+importance: 8
 category: work
 ---
 
