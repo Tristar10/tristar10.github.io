@@ -11,13 +11,13 @@ My B6 Passat has been my main car project since May 2022. It is a North American
 
 Almost everything I did to it is on my Bilibili channel, [Tristarrrr](https://space.bilibili.com/14719943), narrated in Chinese. This page collects those videos in English, grouped by theme, with written-up blog posts for the bigger jobs.
 
-{% include figure.liquid loading="eager" path="assets/img/blog/b6-cluster/cover.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="The high-line cluster swap, one of the first electronics jobs on the car." %}
+{% include figure.liquid loading="eager" path="assets/img/blog/b6-cluster/cover.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="The Passat CC cluster swap, one of the first electronics jobs on the car." %}
 
 ## Write-ups
 
 | Post                                                                                 | What it covers                                                                       |
 | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| [Swapping a black-and-white cluster into a 4Motion B6](/blog/2023/b6-passat-4motion-cluster-swap/) | Sourcing a high-line cluster and building an adapter harness for the 4Motion car     |
+| [Swapping a Passat CC cluster into my 4Motion B6](/blog/2023/b6-passat-4motion-cluster-swap/) | A junkyard CC cluster, and adding the missing 4Motion fuel sender wires to the adapter |
 | [Instrument clusters: from black-and-white to 3D](/blog/2023/b6-passat-cluster-series/)            | All three cluster videos: the swap, flashing the cluster firmware, and the 3D cluster |
 | [Getting factory adaptive cruise working](/blog/2023/b6-passat-adaptive-cruise/)                   | The four-video adaptive cruise saga: gateway trouble, the stalk, and getting it back  |
 | [Head units: CarPlay, custom themes and unlocking the 682](/blog/2025/b6-passat-head-unit/)        | Installing a CarPlay unit, a custom theme, and unlocking hidden head-unit menus      |
@@ -37,7 +37,7 @@ Most of my time on this car went into its electronics. The B6 is old enough to b
 | -------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | Jan 2023 | [迈腾B6/高尔夫5 一抹蓝流水转向灯接线教程](https://www.bilibili.com/video/BV1ed4y157vT/)                       | Wiring tutorial for blue sequential turn signals (B6 Passat / Golf 5)       |
 | Mar 2023 | [2008迈腾原厂自适应巡航使用体验](https://www.bilibili.com/video/BV1W84y1A7TF/)                               | Using the factory adaptive cruise control                                   |
-| Mar 2023 | [迈腾B6四驱版本改黑白仪表有多难？](https://www.bilibili.com/video/BV1sc411L7Yj/)                              | Fitting the black-and-white high-line cluster to the 4Motion car            |
+| Mar 2023 | [迈腾B6四驱版本改黑白仪表有多难？](https://www.bilibili.com/video/BV1sc411L7Yj/)                              | Fitting a 2012 Passat CC's black-and-white cluster to the 4Motion car            |
 | Mar 2023 | [迈腾B6 没法刷隐藏？拆开仪表烧写软件不就好了！](https://www.bilibili.com/video/BV1KL411X7x5/)                     | Opening the cluster and flashing its software to unlock hidden features     |
 | Apr 2023 | [迈腾B6改网关亏掉八千块钱？？？](https://www.bilibili.com/video/BV1Mh4y1W7yU/)                              | An expensive gateway swap, and how I fixed adaptive cruise not communicating |
 | Apr 2023 | [给3.6瓦罐老迈腾B6装Carplay主机684和麦克风](https://www.bilibili.com/video/BV1ik4y1a7Md/)                     | Installing a CarPlay head unit (684) and microphone                         |

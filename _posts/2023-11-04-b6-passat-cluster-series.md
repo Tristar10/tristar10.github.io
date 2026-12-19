@@ -2,7 +2,7 @@
 layout: post
 title: "B6 Passat instrument clusters: from black-and-white to 3D"
 date: 2023-11-04 12:00:00-0400
-description: Three videos, three cluster jobs on my 4Motion B6 Passat. A high-line cluster swap, flashing the cluster's firmware to unlock hidden features, and a 3D-display cluster.
+description: Three videos, three cluster jobs on my 4Motion B6 Passat. A Passat CC cluster swap, flashing the cluster's firmware to unlock hidden features, and a 3D-display cluster.
 tags: car-mods vw-b6 wiring
 categories: cars
 thumbnail: assets/img/blog/b6-cluster/cover.jpg
@@ -13,7 +13,7 @@ _Part of [Project Passat](/projects/passat/). The videos are on my Bilibili chan
 
 The instrument cluster was the first module I really dug into on the Passat, and I ended up going through it three times in 2023. Each step needed a little more than the last: first wiring, then firmware, then a cluster the car was never meant to have.
 
-## 1. The black-and-white high-line cluster (March 2023)
+## 1. The black-and-white Passat CC cluster (March 2023)
 
 {% include bilibili.liquid bvid="BV1sc411L7Yj" title="Fitting the black-and-white cluster to a 4Motion B6" %}
 
@@ -21,7 +21,7 @@ The instrument cluster was the first module I really dug into on the Passat, and
   迈腾B6四驱版本改黑白仪表有多难？ "How hard is it to fit the black-and-white cluster to a 4WD Magotan B6?"
 </div>
 
-The stock cluster's small display works, but the high-line cluster has a large white-on-black multifunction display with full menus. On the 4Motion car it isn't plug-and-play, so I built an adapter harness between the car's connector and the new cluster. The full write-up is in [Swapping a black-and-white cluster into a 4Motion B6 Passat](/blog/2023/b6-passat-4motion-cluster-swap/).
+B6s up to 2010 have the original cluster with a red display. I fitted a white-on-black cluster from a junkyard 2012 Passat CC. The eBay adapter harness was missing the 4Motion car's second fuel sender (G169), so I added those wires myself with jumper-wire terminals. The full write-up is in [Swapping a Passat CC cluster into my 4Motion B6 Passat](/blog/2023/b6-passat-4motion-cluster-swap/).
 
 ## 2. Flashing the cluster to unlock hidden features (March 2023)
 
