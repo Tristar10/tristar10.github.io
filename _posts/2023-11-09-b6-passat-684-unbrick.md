@@ -68,4 +68,4 @@ To spare the battery during the long download, I turned off the car's lights. Th
 
 After a reboot it installed the software, and the head unit's interface came back. It works again.
 
-{% include figrow.liquid dir="assets/img/blog/b6-684-unbrick" a="ui_back" b="working" caption="The interface back after recovery (left, with a "component protection is active" message), and the unit working again (right)." %}
+{% include figrow.liquid dir="assets/img/blog/b6-684-unbrick" a="ui_back" b="working" caption="The interface back after recovery (left, with a component protection message), and the unit working again (right)." %}
