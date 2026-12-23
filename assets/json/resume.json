@@ -5,7 +5,7 @@
     "image": "",
     "email": "szz5ft@virginia.edu",
     "phone": "",
-    "url": "linktr.ee/tristar10",
+    "url": "https://linktr.ee/tristar10",
     "summary": "I am a computer engineer specializing in embedded systems, vehicle software and autonomous racing, with a B.S. and M.Eng. in Computer Engineering from the University of Virginia. I bring experience across the automotive, robotics and aerospace industries, and I like combining computer systems with those fields to build innovative products. I am also an independent music producer and build my own audio plugins.",
     "location": {
       "city": "Houston",
@@ -176,7 +176,7 @@
       "name": "AU/VST effects plugin collection",
       "summary": "A collection of home-made AU/VST audio effects for music production (MU45 course series).",
       "highlights": ["C++", "JUCE", "Audio Plugins"],
-      "url": "/projects/1_project%20copy/"
+      "url": "/projects/mu45_plugins/"
     },
     {
       "name": "JavaFX Wordle Game",

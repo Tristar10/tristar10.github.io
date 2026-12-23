@@ -1,0 +1,19 @@
+# Groups of related posts. A post joins a series with `series: <id>` and `part: <n>` in its front matter.
+- id: clusters
+  title: Instrument clusters
+  blurb: From the original display to a colour 3D cluster the car was never meant to have.
+  overview: /blog/2023/b6-passat-cluster-series/
+- id: cruise
+  title: Adaptive cruise
+  blurb: Breaking the factory radar cruise, and the relay, stalk and sensor that brought it back.
+  overview: /blog/2023/b6-passat-adaptive-cruise/
+- id: head-unit
+  title: Head unit
+  blurb: CarPlay, new firmware, and recovering the unit after bricking it.
+  overview: /blog/2025/b6-passat-head-unit/
+- id: interior
+  title: Interior
+  blurb: Junkyard finds.
+- id: motorsport
+  title: Motorsport
+  blurb: Autocross and track days in a family wagon.

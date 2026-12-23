@@ -3,8 +3,12 @@ layout: page
 title: Wobbler-A VST/AU Plugin that makes your sound wobble.
 description: This effect plugin is meant to create WObble Chords/Bass in music.
 img: assets/img/Cover.png
-importance: 7
-category: work
+category: audio
+importance: 1
+github: https://github.com/Tristar10/MU45-Wobbler-Plugin
+short: Wobbler
+card: An audio plugin that adds tempo-synced wobble to chords and bass, with a live waveform.
+stack: [C++, DSP, VST/AU]
 ---
 
 I have been producing music for 6+ years now, and being as a computer engineer with solid foundation of digital signal processing and electrical engineering, I have always been thinking on combine my knowledge into music-making.

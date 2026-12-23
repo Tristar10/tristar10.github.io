@@ -1,0 +1,10 @@
+# Headings on the Projects page. A project joins a group with `category: <id>` in its front matter.
+- id: embedded
+  title: Embedded systems
+  blurb: Hardware, firmware and the networks inside cars.
+- id: software
+  title: Software and apps
+  blurb: Tools and games, some of which you can run right here in the browser.
+- id: audio
+  title: Audio
+  blurb: Plugins I wrote for my own music production.

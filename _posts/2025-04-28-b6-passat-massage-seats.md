@@ -7,6 +7,8 @@ tags: car-mods vw-b6 wiring
 categories: cars
 thumbnail: assets/img/blog/b6-massage-seats/seat.jpg
 related_posts: false
+series: interior
+part: 1
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [给迈腾B6换垃圾场捡到的通风按摩座椅](https://www.bilibili.com/video/BV1vgGkzfEkT/) ("Fitting ventilated massage seats from a junkyard to my B6")._

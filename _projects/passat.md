@@ -1,48 +1,47 @@
 ---
 layout: page
-title: Project Passat - my VR6 4Motion B6 Passat wagon
+title: Project Passat
 description: Four years of retrofits, wiring, head-unit hacking and autocross on a North American 3.6 VR6 4Motion B6 Passat wagon, documented on my Bilibili channel.
 img: assets/img/blog/b6-cluster/cover.jpg
-importance: 3
-category: work
+category: garage
+importance: 1
+nav_section: garage
 ---
 
 My B6 Passat has been my main car project since May 2022. It is a North American-spec 3.6 VR6 wagon with the 6-speed automatic and 4Motion all-wheel drive (the same generation is sold in China as the Magotan B6), wearing R36-style looks and a Snow Miku livery. It has been my commuter, my electronics test bench and, more recently, my autocross car.
 
-Almost everything I did to it is on my Bilibili channel, [Tristarrrr](https://space.bilibili.com/14719943), narrated in Chinese. This page collects those videos in English, grouped by theme, with written-up blog posts for the bigger jobs.
+Almost everything I did to it is on my Bilibili channel, [Tristarrrr](https://space.bilibili.com/14719943), narrated in Chinese. The bigger jobs are written up in English below, and every video is listed at the bottom.
 
 {% include figure.liquid loading="eager" path="assets/img/blog/b6-cluster/cover.jpg" class="img-fluid rounded z-depth-1" zoomable=true caption="The Passat CC cluster swap, one of the first electronics jobs on the car." %}
 
-## Write-ups
+<nav class="jump" aria-label="Sections on this page">
+{% for series in site.data.series %}<a href="#{{ series.id }}">{{ series.title }}</a>{% endfor %}<a href="#videos">All videos</a>
+</nav>
 
-| Post                                                                                 | What it covers                                                                       |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| [Swapping a Passat CC cluster into my 4Motion B6](/blog/2023/b6-passat-4motion-cluster-swap/) | A junkyard CC cluster, and adding the missing 4Motion fuel sender wires to the adapter |
-| [Instrument clusters: from black-and-white to 3D](/blog/2023/b6-passat-cluster-series/)            | All three cluster videos: the swap, flashing the cluster firmware, and the 3D cluster |
-| [Getting factory adaptive cruise working](/blog/2023/b6-passat-adaptive-cruise/)                   | The four-video adaptive cruise saga: gateway trouble, the stalk, and getting it back  |
-| [Head units: CarPlay, custom themes and firmware](/blog/2025/b6-passat-head-unit/)        | Installing a CarPlay unit, a custom theme, and unlocking hidden head-unit menus      |
-| [Flashing the cluster EEPROM](/blog/2023/b6-passat-cluster-eeprom-flash/) | Reading the 24LC32 with a CH341A, fixing the mileage and options |
-| [Fitting a 2021-23 US Passat 3D colour cluster](/blog/2023/b6-passat-3d-cluster/) | Moving NMS cluster internals into the B6 housing, immobiliser EEPROMs |
-| [A gateway swap broke my adaptive cruise](/blog/2023/b6-passat-gateway-acc-relay/) | Tracking the ACC fault to relay J788 behind the dash |
-| [Swapping in a rare adaptive-cruise stalk](/blog/2023/b6-passat-acc-stalk/) | Steering wheel, column and clock spring removal for a wagon + ACC stalk |
-| [The missing steering angle sensor piece](/blog/2023/b6-passat-acc-back/) | G85 basic settings, a loose plug, and the 255 mph ACC bug |
-| [Installing a CarPlay head unit](/blog/2023/b6-passat-carplay-684/) | The 684 unit, CarPlay patch and a factory-position microphone |
-| [Flashing the head unit to 684D](/blog/2023/b6-passat-682d/) | CPU ID, metainfo generator, SWDL unlock and SD-card update |
-| [Replacing the 684's touchscreen](/blog/2023/b6-passat-684-touchscreen/) | A $10 anti-glare digitizer for a screen with dead spots |
-| [Unbricking the 684 over UART](/blog/2023/b6-passat-684-unbrick/) | Quadlock TX/RX pins, CH340, PuTTY and TechniBoot emergency download |
-| [Unlocking the vehicle menu, part 1](/blog/2025/b6-passat-682-vehicle-menu/) | Cross-flashing a North American unit to EU firmware, and bricking it again |
-| [Junkyard ventilated massage seats](/blog/2025/b6-passat-massage-seats/) | Fitting ventilated, massaging seats from a junkyard car |
-| [A family wagon at autocross and track days](/blog/2026/b6-passat-motorsport/)                     | Autocross and track-day results in a big, heavy all-wheel-drive wagon                 |
+{% for series in site.data.series %}
+{% assign series_posts = site.posts | where: "series", series.id | sort: "part" %}
 
-## Electronics and retrofits
+<section class="group" id="{{ series.id }}">
+  <div class="group-head">
+    <h2>{{ series.title }}</h2>
+    {% if series.overview %}<a href="{{ series.overview | relative_url }}">Watch the series</a>{% endif %}
+  </div>
+  <p class="group-blurb">{{ series.blurb }}</p>
+  <div class="tiles tiles-3">
+    {% for post in series_posts %}
+      {% include post_card.liquid post=post parts=series_posts.size %}
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
 
-Most of my time on this car went into its electronics. The B6 is old enough to be easy to take apart and new enough to have CAN-bus modules that can be swapped, recoded and flashed, which makes it a great platform to learn on. For the same kind of work on my newer car, see [OpenHaldex-S3](/projects/openhaldex/) and [AltScreen TT](/projects/altscreen/).
+## All videos
+{: #videos}
 
-{% include bilibili.liquid bvid="BV1W84y1A7TF" title="Driving with the B6's factory adaptive cruise control" %}
+The videos are on Bilibili, narrated in Chinese.
 
-<div class="caption">
-  My most-watched Passat video: what driving with the 2008 Magotan's factory adaptive cruise control is like.
-</div>
+<details markdown="1">
+<summary>Electronics and retrofits</summary>
 
 | Date     | Video                                                                                           | What it is                                                                  |
 | -------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
@@ -62,7 +61,10 @@ Most of my time on this car went into its electronics. The B6 is old enough to b
 | Apr 2025 | [给迈腾B6换垃圾场捡到的通风按摩座椅](https://www.bilibili.com/video/BV1vgGkzfEkT/)                              | Fitting ventilated, massaging seats I pulled from a junkyard                |
 | Aug 2025 | [北美版682车机解锁车辆菜单，为什么要费这么大劲？](https://www.bilibili.com/video/BV14jhQzHEiS/)                   | Unlocking the vehicle menu on a North American 682 head unit, part 1        |
 
-## Mechanical, wheels and looks
+</details>
+
+<details markdown="1">
+<summary>Mechanical, wheels and looks</summary>
 
 | Date     | Video                                                                                    | What it is                                                         |
 | -------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
@@ -76,7 +78,10 @@ Most of my time on this car went into its electronics. The B6 is old enough to b
 | Feb 2023 | [美国特供R36瓦罐痛车 绞牙车高不到一指通勤实录](https://www.bilibili.com/video/BV1gG4y1K7L2/)                   | Commuting on coilovers with less than a finger of tyre gap         |
 | Feb 2023 | [VR6瓦罐沉浸式改车Vlog！大排量自吸改性能进气！](https://www.bilibili.com/video/BV1Cb411Q7j6/)                | Fitting a performance intake to the naturally aspirated VR6        |
 
-## Driving
+</details>
+
+<details markdown="1">
+<summary>Driving</summary>
 
 | Date     | Video                                                                                   | What it is                                                     |
 | -------- | --------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
@@ -88,12 +93,6 @@ Most of my time on this car went into its electronics. The B6 is old enough to b
 | Mar 2023 | [美国匹明山到此一游 R36排气纯享跑山](https://www.bilibili.com/video/BV1xs4y1V7pC/)                        | Mountain drive, exhaust sound only                             |
 | Sep 2023 | [【美国跑山Vlog】2023秋新学期第一跑 Pt.1](https://www.bilibili.com/video/BV1H841167U3/) / [Pt.2](https://www.bilibili.com/video/BV1xP411a7Ra/) | First mountain drive of the fall 2023 semester                 |
 
-## Autocross and track days
+</details>
 
-Once I started doing autocross, the wagon turned out to be a better track car than anyone expected, especially in the rain, where 4Motion makes a real difference. Results and videos are in [the motorsport write-up](/blog/2026/b6-passat-motorsport/).
-
-{% include bilibili.liquid bvid="BV1SyDzBpEJJ" title="UVA track day in the B6 Passat" %}
-
-<div class="caption">
-  UVA Cup track day, April 2026: 24th of 66 overall and third in class, in a Passat wagon.
-</div>
+Autocross and track-day videos are in the [motorsport write-up](/blog/2026/b6-passat-motorsport/).

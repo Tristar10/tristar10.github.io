@@ -3,8 +3,13 @@ layout: page
 title: AltScreen TT - CarPlay maps on the Audi TT Virtual Cockpit
 description: Porting a CarPlay "AltScreen" hack to my 2019 Audi TT, so Apple and Google Maps run on the Virtual Cockpit with my own turn-by-turn panel.
 img: assets/img/altscreen/panel_layouts.png
-importance: 2
-category: work
+category: embedded
+importance: 3
+featured: true
+github: https://github.com/Tristar10/audi-tt-8s-altscreen
+short: AltScreen TT
+card: Apple and Google Maps on the Audi TT Virtual Cockpit, with my own turn-by-turn panel.
+stack: [QNX, CarPlay, Reverse engineering]
 ---
 
 The Audi TT 8S has no centre screen. Everything lives in the 12.3" Virtual Cockpit behind the steering wheel, and while the car supports Apple CarPlay, the cockpit's map tab only ever shows Audi's own navigation. I wanted Apple Maps and Google Maps from my iPhone on that map tab, with proper turn arrows next to the speedometer.

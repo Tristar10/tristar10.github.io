@@ -3,8 +3,11 @@ layout: page
 title: Cube Game - a multithreaded RTOS game on the TM4C123G
 description: A team-built real-time embedded game on an ARM Cortex-M4, with RTOS threads, semaphores, joystick input, LCD graphics and PWM sound.
 img: assets/img/rtos_cube_game/gameplay.jpg
+category: embedded
 importance: 4
-category: work
+short: RTOS Cube Game
+card: A multithreaded game on an ARM Cortex-M4, with threads and semaphores sharing one small screen.
+stack: [RTOS, ARM Cortex-M4, C]
 ---
 
 Cube Game was the final project for the Advanced Embedded Systems class at UVA (spring 2026), built by Team Beta: Haizhou Yu, Evan Sage, Nina Pournaras and Xinwei Li. It runs on a TI TM4C123G LaunchPad (ARM Cortex-M4) with a booster pack carrying a joystick, buttons, a buzzer and a 128×128 color LCD, running on an RTOS with threads, semaphores, sleep and kill.

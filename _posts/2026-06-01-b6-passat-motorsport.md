@@ -6,6 +6,9 @@ description: Taking my big, heavy 3.6 VR6 4Motion B6 Passat wagon to autocross a
 tags: autocross vw-b6 motorsport
 categories: cars
 related_posts: false
+icon: fa-solid fa-flag-checkered
+series: motorsport
+part: 1
 ---
 
 _Part of [Project Passat](/projects/passat/). The videos are on my Bilibili channel._

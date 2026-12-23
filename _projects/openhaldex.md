@@ -3,8 +3,13 @@ layout: page
 title: OpenHaldex-S3 - DIY AWD controller tinkering
 description: Building, flashing and extending an open-source ESP32-S3 Haldex AWD controller, from browser flashing to RaceChrono telemetry.
 img: assets/img/openhaldex/t2can_box.jpg
-importance: 1
-category: work
+category: embedded
+importance: 2
+featured: true
+github: https://github.com/Tristar10/OpenHaldex-S3
+short: OpenHaldex-S3
+card: An open-source all-wheel-drive controller I built for my Audi TT, then extended with live lap telemetry.
+stack: [ESP32-S3, CAN bus, C++]
 ---
 
 [OpenHaldex-S3](https://github.com/meatro/OpenHaldex-S3) is an open-source all-wheel-drive controller for Haldex-equipped VW and transverse Audi cars. It runs on an off-the-shelf ESP32-S3 board and plugs in inline at the factory Haldex connector. From there it can pass the car's CAN traffic through untouched, or rewrite selected signals to ask the Haldex coupling for a different amount of lock. A built-in web UI handles setup, lock maps, diagnostics and over-the-air updates.

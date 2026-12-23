@@ -7,6 +7,8 @@ tags: car-mods vw-b6 can-bus
 categories: cars
 thumbnail: assets/img/blog/b6-acc-back/acc_golf.jpg
 related_posts: false
+series: cruise
+part: 3
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [可靠的德国车又又又给我手贱搞坏了，迈腾B6的原厂自适应巡航回来了！](https://www.bilibili.com/video/BV1Hc411y7Ry/) ("I broke my 'reliable German car' again by tinkering, but the B6's factory adaptive cruise is back!")._

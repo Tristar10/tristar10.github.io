@@ -7,6 +7,8 @@ tags: car-mods vw-b6 infotainment
 categories: cars
 thumbnail: assets/img/blog/b6-carplay-684/final.jpg
 related_posts: false
+series: head-unit
+part: 1
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [今天来给3.6瓦罐老迈腾B6装Carplay主机684和麦克风](https://www.bilibili.com/video/BV1ik4y1a7Md/) ("Installing a CarPlay 684 head unit and microphone in my old 3.6 VR6 B6")._

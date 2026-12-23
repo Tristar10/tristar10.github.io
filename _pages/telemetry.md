@@ -4,6 +4,7 @@ title: Telemetry
 permalink: /telemetry/
 description: Compare RaceChrono laps directly in your browser.
 nav: false
+nav_section: projects
 chart:
   chartjs: true
 map: true

@@ -1,0 +1,34 @@
+{% comment %} Series box for a post. position="top" lists the parts, position="bottom" shows previous and next. {% endcomment %}
+{% assign series = site.data.series | where: 'id', page.series | first %}
+{% assign series_posts = site.posts | where: 'series', page.series | sort: 'part' %}
+{% if series and series_posts.size > 1 %}
+  {% if include.position == 'top' %}
+    <nav class="series-box" aria-label="{{ series.title }} series">
+      <p class="series-title">{{ series.title }}: part {{ page.part }} of {{ series_posts.size }}</p>
+      <ol>
+        {% for s in series_posts %}
+          <li>
+            {% if s.url == page.url %}
+              <strong aria-current="page">{{ s.title }}</strong>
+            {% else %}
+              <a href="{{ s.url | relative_url }}">{{ s.title }}</a>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </nav>
+  {% else %}
+    {% assign prev_part = page.part | minus: 1 %}
+    {% assign next_part = page.part | plus: 1 %}
+    {% assign prev_post = series_posts | where: 'part', prev_part | first %}
+    {% assign next_post = series_posts | where: 'part', next_part | first %}
+    <nav class="series-steps" aria-label="More in this series">
+      {% if prev_post %}
+        <a href="{{ prev_post.url | relative_url }}"><span>Part {{ prev_part }}</span>{{ prev_post.title }}</a>
+      {% endif %}
+      {% if next_post %}
+        <a class="series-next" href="{{ next_post.url | relative_url }}"><span>Next: part {{ next_part }}</span>{{ next_post.title }}</a>
+      {% endif %}
+    </nav>
+  {% endif %}
+{% endif %}

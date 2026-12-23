@@ -7,6 +7,8 @@ tags: car-mods vw-b6 infotainment
 categories: cars
 thumbnail: assets/img/blog/b6-684-touchscreen/working.jpg
 related_posts: false
+series: head-unit
+part: 2
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [给我的断触682车机换一个触摸屏](https://www.bilibili.com/video/BV1ca4y1Q7du/) ("Replacing the touchscreen on my 682 head unit with dead spots")._

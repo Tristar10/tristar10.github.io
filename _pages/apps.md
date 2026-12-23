@@ -5,17 +5,8 @@ permalink: /apps/
 description: Interactive tools you can use in the browser.
 # Car Duel is served from car-duel/ (copied from Tristar10/Car-Guessing docs/). Empty = "Launching soon".
 car_duel_url: /car-duel/
-nav: true
-nav_order: 4
-dropdown: true
-children:
-  - title: All Apps
-    permalink: /apps/
-    url: /apps/
-  - title: divider
-  - title: Telemetry Analyzer
-    permalink: /telemetry/
-    url: /telemetry/
+nav: false
+nav_section: projects
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/apps.css' | relative_url }}">

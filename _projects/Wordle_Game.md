@@ -3,8 +3,12 @@ layout: page
 title: JAVAFX Wordle Game
 description: A replica game of the NYT's Wordle to solve some addiction issue
 img: assets/img/nyt_gui.png
-importance: 8
-category: work
+category: software
+importance: 4
+github: https://github.com/Tristar10/Wordle-GUI
+short: JavaFX Wordle
+card: A desktop version of the NYT word game, built with a friend for a software development class.
+stack: [Java, JavaFX]
 ---
 
 This is a project that I made for CS3140 software development. I was in a group with my good friend Jiaji Ma (Shout out to him and also Cookout) when we created this together.

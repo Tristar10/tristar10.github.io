@@ -7,6 +7,8 @@ tags: car-mods vw-b6 eeprom
 categories: cars
 thumbnail: assets/img/blog/b6-cluster-flash/board.jpg
 related_posts: false
+series: clusters
+part: 2
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [迈腾B6 没法刷隐藏？拆开仪表烧写软件不就好了！](https://www.bilibili.com/video/BV1KL411X7x5/) ("Can't unlock hidden features on the B6? Just open the cluster and flash it!")._

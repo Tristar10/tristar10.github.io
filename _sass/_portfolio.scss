@@ -1,0 +1,325 @@
+/******************************************************************************
+ * Home page, project and post cards, series navigation
+ ******************************************************************************/
+
+.btn-solid,
+.btn-line {
+  border: 1px solid var(--global-theme-color);
+  border-radius: 4px;
+  display: inline-block;
+  font-weight: 500;
+  padding: 0.45rem 0.95rem;
+
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+a.btn-solid {
+  background: var(--global-theme-color);
+  color: #fff;
+
+  &:hover {
+    color: #fff;
+    filter: brightness(0.9);
+  }
+}
+
+a.btn-line {
+  border-color: var(--global-divider-color);
+  color: var(--global-text-color);
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+  }
+}
+
+.hero {
+  align-items: center;
+  display: grid;
+  gap: 2.5rem;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  padding: 3rem 0 1rem;
+
+  h1 {
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+
+  .hero-tagline {
+    font-size: 1.35rem;
+    line-height: 1.4;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 1.5rem 0 0;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  .hero-img {
+    aspect-ratio: 4 / 5;
+    border-radius: 6px;
+    object-fit: cover;
+  }
+}
+
+.group {
+  margin-top: 3rem;
+  scroll-margin-top: 70px;
+
+  > h2,
+  .group-head h2 {
+    font-size: 1.6rem;
+    margin: 0;
+  }
+
+  .group-blurb {
+    color: var(--global-text-color-light);
+    margin: 0.35rem 0 0;
+  }
+
+  .tiles {
+    margin-top: 1.25rem;
+  }
+
+  .prose {
+    margin-top: 1rem;
+    max-width: 68ch;
+  }
+}
+
+.group-head {
+  align-items: baseline;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.group + h2,
+.group-more {
+  margin-top: 3rem;
+}
+
+.tiles {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.tiles-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tiles-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tile {
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  transition: border-color 160ms ease;
+
+  &:hover,
+  &:focus-within {
+    border-color: var(--global-theme-color);
+  }
+}
+
+.tile-media {
+  align-items: center;
+  aspect-ratio: 16 / 9;
+  background: var(--global-code-bg-color);
+  color: var(--global-theme-color);
+  display: flex;
+  font-size: 3rem;
+  justify-content: center;
+  overflow: hidden;
+
+  figure,
+  picture {
+    display: block;
+    height: 100%;
+    margin: 0;
+    width: 100%;
+  }
+
+  .tile-img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+.tile-media .tile-img-low {
+  object-position: 50% 72%;
+}
+
+.tile-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1rem 1.1rem 1.1rem;
+
+  p {
+    margin: 0;
+  }
+}
+
+.tile-title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0 0 0.35rem;
+
+  .tile-link {
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    // The whole card opens the title's link.
+    &::after {
+      content: "";
+      inset: 0;
+      position: absolute;
+    }
+  }
+}
+
+.tiles-3 .tile-title {
+  font-size: 1.02rem;
+}
+
+.tiles-large .tile-title {
+  font-size: 1.6rem;
+}
+
+.tile:hover .tile-link {
+  color: var(--global-theme-color);
+}
+
+.tile-body .tile-meta {
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
+  margin: 0.15rem 0 0.3rem;
+}
+
+.tile-text + .tile-meta {
+  margin-top: 0.6rem;
+}
+
+.tile-body .tile-actions {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: auto;
+  padding-top: 0.6rem;
+  // Keep these links clickable above the card-wide link.
+  position: relative;
+  width: fit-content;
+  z-index: 1;
+}
+
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-top: 1.5rem;
+}
+
+article details {
+  border-bottom: 1px solid var(--global-divider-color);
+  padding: 0.75rem 0;
+
+  summary {
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  table {
+    margin-top: 0.75rem;
+  }
+}
+
+.series-box {
+  background: var(--global-code-bg-color);
+  border-radius: 6px;
+  margin-bottom: 2rem;
+  padding: 1rem 1.25rem;
+
+  .series-title {
+    font-weight: 500;
+    margin: 0 0 0.4rem;
+  }
+
+  ol {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+}
+
+.series-steps {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 3rem;
+
+  a {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+
+    &:hover {
+      border-color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  span {
+    color: var(--global-text-color-light);
+    display: block;
+    font-size: 0.85rem;
+  }
+
+  .series-next {
+    grid-column: 2;
+    text-align: right;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    padding-top: 1.5rem;
+
+    h1 {
+      font-size: 2.2rem;
+    }
+
+    .hero-img {
+      aspect-ratio: 4 / 3;
+      object-position: 50% 30%;
+    }
+  }
+
+  .tiles-2,
+  .tiles-3,
+  .series-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .series-steps .series-next {
+    grid-column: 1;
+  }
+}

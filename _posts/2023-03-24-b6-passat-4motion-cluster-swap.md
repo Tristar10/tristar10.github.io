@@ -7,6 +7,8 @@ tags: car-mods vw-b6 wiring
 categories: cars
 thumbnail: assets/img/blog/b6-cluster/cover.jpg
 related_posts: false
+series: clusters
+part: 1
 ---
 
 _Part of [Project Passat](/projects/passat/), my B6 Passat build. This post is the written version of my Bilibili video [迈腾B6四驱版本改黑白仪表有多难？](https://www.bilibili.com/video/BV1sc411L7Yj/) ("How hard is it to fit the black-and-white cluster to a 4WD Magotan B6?")._

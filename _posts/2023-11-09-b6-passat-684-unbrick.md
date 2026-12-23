@@ -7,6 +7,8 @@ tags: car-mods vw-b6 infotainment
 categories: cars
 thumbnail: assets/img/blog/b6-684-unbrick/boot_log.jpg
 related_posts: false
+series: head-unit
+part: 4
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [我把684车机刷成砖了！然后妙手回春救回来了！](https://www.bilibili.com/video/BV17j411h71q/) ("I bricked my 684 head unit! Then brought it back to life!")._

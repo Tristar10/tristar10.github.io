@@ -7,6 +7,8 @@ tags: car-mods vw-b6 can-bus
 categories: cars
 thumbnail: assets/img/blog/b6-gateway/relay479.jpg
 related_posts: false
+series: cruise
+part: 1
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [迈腾B6改网关亏掉八千块钱？？？我是如何解决自适应巡航无法通信的](https://www.bilibili.com/video/BV1Mh4y1W7yU/) ("Lost 8,000 swapping the B6's gateway? How I fixed adaptive cruise not communicating")._

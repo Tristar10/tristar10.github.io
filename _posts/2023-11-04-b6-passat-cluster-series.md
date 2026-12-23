@@ -7,6 +7,7 @@ tags: car-mods vw-b6 wiring
 categories: cars
 thumbnail: assets/img/blog/b6-cluster/cover.jpg
 related_posts: false
+hidden: true
 ---
 
 _Part of [Project Passat](/projects/passat/). The videos are on my Bilibili channel, narrated in Chinese._

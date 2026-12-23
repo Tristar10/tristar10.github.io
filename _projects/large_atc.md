@@ -3,8 +3,12 @@ layout: page
 title: Large ATC - a VR air traffic control simulator
 description: A team-built Unity VR simulation of a multi-runway airport, with waypoint-based aircraft routing, a floating VR control panel and local voice commands.
 img: assets/img/large_atc/airport_overview.jpg
-importance: 5
-category: work
+category: software
+importance: 2
+github: https://github.com/hanse7962/Large-ATC-Project
+short: Large ATC
+card: A VR air traffic control simulator for Meta Quest 3, with voice commands. Team project.
+stack: [Unity, VR, Voice]
 ---
 
 Large ATC was a spring 2026 team project: a virtual reality air traffic control simulator in Unity, built for the Meta Quest 3. It extends an earlier, smaller single-airport ATC simulation into a large airport with two player-controlled runways, a control tower, taxiways and gates. You stand in the tower and clear aircraft to land, take off or hold, either with buttons in VR or by speaking the instruction.

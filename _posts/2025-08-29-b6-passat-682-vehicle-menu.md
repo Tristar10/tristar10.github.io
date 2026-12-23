@@ -7,6 +7,8 @@ tags: car-mods vw-b6 infotainment
 categories: cars
 thumbnail: assets/img/blog/b6-682-vehicle-menu/download.jpg
 related_posts: false
+series: head-unit
+part: 5
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [北美版682车机解锁车辆菜单，为什么要费这么大劲？【第一期】](https://www.bilibili.com/video/BV14jhQzHEiS/) ("Unlocking the vehicle menu on a North American 682: why does it take so much effort? Part 1")._

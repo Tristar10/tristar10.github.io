@@ -3,8 +3,12 @@ layout: page
 title: AU/VST effects plugin collection
 description: Here is a collection of my home-made AU/VST music effects for musical production.
 img: assets/img/EQ.png
-importance: 6
-category: work
+category: audio
+importance: 2
+github: https://github.com/Tristar10?tab=repositories&q=MU45
+short: Effects plugin collection
+card: My own EQ, delay and chorus plugins for music production.
+stack: [C++, DSP, VST/AU]
 ---
 
 I have been producing music for 6+ years now, and being as a computer engineer with solid foundation of digital signal processing and electrical engineering, I have always been thinking on combine my knowledge into music-making.

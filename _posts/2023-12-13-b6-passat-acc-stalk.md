@@ -7,6 +7,8 @@ tags: car-mods vw-b6 can-bus
 categories: cars
 thumbnail: assets/img/blog/b6-acc-stalk/wiper_acc.jpg
 related_posts: false
+series: cruise
+part: 2
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [自己动手给痛车R36换自适应巡航拨杆](https://www.bilibili.com/video/BV1s94y1N7Yc/) ("Swapping the adaptive cruise stalk on my itasha R36 myself")._

@@ -3,8 +3,13 @@ layout: page
 title: MIDICreator - a smart MIDI controller for beginner producers
 description: My ECE capstone, which I led. A 12-button MIDI controller with a built-in screen, a chord mode and a guitar strum mode, built on a Raspberry Pi Pico.
 img: assets/img/midicreator/controller.jpg
-importance: 0
-category: work
+category: embedded
+importance: 1
+featured: true
+github: https://github.com/ZzzzzzT233/TBC_Capstone
+short: MIDICreator
+card: A MIDI controller with a built-in screen that helps beginners play chords in key. My capstone, which I led.
+stack: [Raspberry Pi Pico, PCB, CAD]
 ---
 
 MIDICreator is the project I care about most. It started as an idea I had been carrying around for years as a music producer, and in my final semester at UVA (Fall 2024) I got to build it as my Electrical and Computer Engineering capstone. I proposed it, led the five-person team **To: Be Continued**, planned the features and parts, wrote the MIDI firmware, and designed the enclosure in CAD.

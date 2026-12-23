@@ -7,6 +7,8 @@ tags: car-mods vw-b6 eeprom
 categories: cars
 thumbnail: assets/img/blog/b6-3d-cluster/four.jpg
 related_posts: false
+series: clusters
+part: 3
 ---
 
 _Part of [Project Passat](/projects/passat/). Written version of my Bilibili video [在美国的迈腾B6改3D仪表，改的焦头烂额啊！](https://www.bilibili.com/video/BV1Qz4y1A7A6/) ("Fitting a 3D cluster to a B6 in the US, and it gave me a real headache!")._

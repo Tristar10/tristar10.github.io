@@ -6,6 +6,7 @@ description: Four videos over nine months. Driving with the B6's factory adaptiv
 tags: car-mods vw-b6 can-bus
 categories: cars
 related_posts: false
+hidden: true
 ---
 
 _Part of [Project Passat](/projects/passat/). The videos are on my Bilibili channel, narrated in Chinese._

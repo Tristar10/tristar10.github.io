@@ -3,12 +3,12 @@ layout: default
 permalink: /blog/
 title: Blog
 nav: true
-nav_order: 1
+nav_order: 4
 pagination:
   enabled: true
   collection: posts
   permalink: /page/:num/
-  per_page: 5
+  per_page: 10
   sort_field: date
   sort_reverse: true
   trail:
@@ -141,6 +141,11 @@ pagination:
       </h3>
       <p>{{ post.description }}</p>
       <p class="post-meta">
+        {% if post.series %}
+          {% assign series = site.data.series | where: "id", post.series | first %}
+          {% assign series_size = site.posts | where: "series", post.series | size %}
+          {% if series_size > 1 %}{{ series.title }}, part {{ post.part }} of {{ series_size }} &nbsp; &middot; &nbsp;{% endif %}
+        {% endif %}
         {{ read_time }} min read &nbsp; &middot; &nbsp;
         {{ post.date | date: '%B %d, %Y' }}
         {% if post.external_source %}
@@ -179,7 +184,7 @@ pagination:
 </div>
 
   <div class="col-sm-3">
-    <img class="card-img" src="{{post.thumbnail | relative_url}}" style="object-fit: cover; height: 90%" alt="image">
+    <img class="card-img" src="{{post.thumbnail | relative_url}}" style="object-fit: cover; height: 90%" alt="" loading="lazy">
   </div>
 </div>
 {% endif %}

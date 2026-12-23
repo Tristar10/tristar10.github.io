@@ -6,6 +6,7 @@ description: Installing a CarPlay head unit in my B6 Passat, designing my own he
 tags: car-mods vw-b6 infotainment
 categories: cars
 related_posts: false
+hidden: true
 ---
 
 _Part of [Project Passat](/projects/passat/). The videos are on my Bilibili channel, narrated in Chinese._

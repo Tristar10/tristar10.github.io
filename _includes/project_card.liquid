@@ -1,0 +1,30 @@
+{% comment %} Usage: {% include project_card.liquid project=project %} {% endcomment %}
+{% assign p = include.project %}
+<div class="tile">
+  <div class="tile-media">
+    {% if p.img %}
+      {% include figure.liquid loading="lazy" path=p.img sizes="(min-width: 768px) 440px, 95vw" alt="" class="tile-img" %}
+    {% else %}
+      <i class="{{ p.icon }}" aria-hidden="true"></i>
+    {% endif %}
+  </div>
+  <div class="tile-body">
+    <h3 class="tile-title">
+      <a class="tile-link" href="{{ p.url | relative_url }}">{{ p.short | default: p.title }}</a>
+    </h3>
+    <p class="tile-text">{{ p.card | default: p.description }}</p>
+    {% if p.stack %}
+      <p class="tile-meta">{{ p.stack | join: ' · ' }}</p>
+    {% endif %}
+    {% if p.demo or p.github %}
+      <p class="tile-actions">
+        {% if p.demo %}
+          <a href="{{ p.demo | relative_url }}" aria-label="Try {{ p.short }}">Try it</a>
+        {% endif %}
+        {% if p.github %}
+          <a href="{{ p.github }}" aria-label="{{ p.short }} on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+        {% endif %}
+      </p>
+    {% endif %}
+  </div>
+</div>

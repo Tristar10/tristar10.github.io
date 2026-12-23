@@ -1,0 +1,19 @@
+{% comment %} Usage: {% include post_card.liquid post=post parts=3 %} (parts is optional) {% endcomment %}
+{% assign c = include.post %}
+<div class="tile">
+  <div class="tile-media">
+    {% if c.thumbnail %}
+      {% include figure.liquid loading="lazy" path=c.thumbnail sizes="(min-width: 768px) 300px, 95vw" alt="" class="tile-img" %}
+    {% else %}
+      <i class="{{ c.icon | default: 'fa-solid fa-wrench' }}" aria-hidden="true"></i>
+    {% endif %}
+  </div>
+  <div class="tile-body">
+    <p class="tile-meta">
+      {% if include.parts and include.parts > 1 %}Part {{ c.part }} · {% endif %}{{ c.date | date: '%b %Y' }}
+    </p>
+    <h3 class="tile-title">
+      <a class="tile-link" href="{{ c.url | relative_url }}">{{ c.title }}</a>
+    </h3>
+  </div>
+</div>

@@ -1,0 +1,57 @@
+---
+layout: default
+---
+<div class="home">
+  <header class="hero">
+    <div class="hero-text">
+      <h1>{{ site.first_name }} {{ site.last_name }}</h1>
+      <p class="hero-tagline">{{ page.tagline }}</p>
+      <p>{{ page.intro }}</p>
+      <p class="hero-actions">
+        <a class="btn-solid" href="{{ '/cv/' | relative_url }}">View my CV</a>
+        <a class="btn-line" href="https://github.com/{{ site.github_username }}"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        <a class="btn-line" href="https://www.linkedin.com/in/{{ site.linkedin_username }}"
+          ><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a
+        >
+        <a class="btn-line" href="mailto:{{ site.email | encode_email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
+      </p>
+    </div>
+    <div class="hero-photo">
+      {% include figure.liquid loading="eager" path="assets/img/prof_pic.jpg" sizes="(min-width: 768px) 300px, 95vw" alt="Haizhou leaning out of a car with a Snow Miku livery and a bike on the roof" class="hero-img" %}
+    </div>
+  </header>
+
+  <section class="group">
+    <div class="group-head">
+      <h2>Selected projects</h2>
+      <a href="{{ '/projects/' | relative_url }}">All projects</a>
+    </div>
+    <div class="tiles tiles-2">
+      {% assign featured = site.projects | where: 'featured', true | sort: 'importance' %}
+      {% for group in site.data.project_groups %}
+        {% assign items = featured | where: 'category', group.id %}
+        {% for project in items %}
+          {% include project_card.liquid project=project %}
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="group">
+    <div class="group-head">
+      <h2>Latest build notes</h2>
+      <a href="{{ '/blog/' | relative_url }}">All posts</a>
+    </div>
+    <div class="tiles tiles-3">
+      {% assign visible = site.posts | where_exp: 'post', 'post.hidden != true' %}
+      {% for post in visible limit: 3 %}
+        {% include post_card.liquid post=post %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="group" id="about">
+    <h2>About me</h2>
+    <div class="prose">{{ content }}</div>
+  </section>
+</div>

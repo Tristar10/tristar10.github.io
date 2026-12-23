@@ -4,62 +4,24 @@ title: Projects
 permalink: /projects/
 description: Things I've designed and built, from car electronics and embedded systems to music tools.
 nav: true
-nav_order: 3
-display_categories: [work]
-horizontal: false
+nav_order: 1
+nav_section: projects
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
+{% for group in site.data.project_groups %}
+{% assign items = site.projects | where: "category", group.id | sort: "importance" %}
+
+<section class="group" id="{{ group.id }}">
+  <h2>{{ group.title }}</h2>
+  <p class="group-blurb">{{ group.blurb }}</p>
+  <div class="tiles tiles-2">
+    {% for project in items %}
+      {% include project_card.liquid project=project %}
     {% endfor %}
   </div>
-  {% endif %}
-  {% endfor %}
+</section>
+{% endfor %}
 
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+<p class="group-more">
+  Looking for the car builds? They're in the <a href="{{ '/garage/' | relative_url }}">Garage / Automotive Engineering</a>. For everything else, see <a href="https://github.com/{{ site.github_username }}?tab=repositories">my GitHub</a>.
+</p>
